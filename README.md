@@ -24,9 +24,7 @@ For any procedural discrepancies, please refer to IVAO Indonesia Divisional proc
     2. **MacOS:**\
     `~/Library/Application Support/IVAO/Aurora/SectorFiles`
     3. **Windows:**\
-      `<Aurora_Root_folder>\SectorFiles`\
-      by default:\
-      `C:\Aurora\SectorFiles`\
+      `%AppData%\IVAO\AuroraWindows\SectorFiles`\
       Your other downloaded sectorfiles will remain intact.
 
 Refer to Aurora Manual to use the program.
